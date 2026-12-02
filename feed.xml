@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Curated Resource Archive</title>
+  <link href="https://amanapweb-create.github.io/resource-archive/" />
+  <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+  <link rel="self" href="https://amanapweb-create.github.io/resource-archive/feed.xml" />
+  <updated>2026-12-02T08:14:32Z</updated>
+  <id>https://amanapweb-create.github.io/resource-archive/</id>
+  <entry>
+    <title>Updated Resource Batch - 2026-12-02</title>
+    <link href="https://amanapweb-create.github.io/resource-archive/" />
+    <id>https://amanapweb-create.github.io/resource-archive/#update-1796199273</id>
+    <updated>2026-12-02T08:14:32Z</updated>
+    <summary>Latest verified technical guides and public document links.</summary>
+  </entry>
+</feed>
